@@ -1,4 +1,4 @@
 WATCHNOTES 1
-u8regr|9|14109703|227|g|8B Regression (1-3)
-u8wgru|8|148854020|227|g|8B W-Grundlagen (4-6)
-u8bedw|10|213330498|227|g|8B Bedingte W. (7-11)
+u8regr|10|155863639|227|g|8B Regression (1-3)
+u8wgru|8|180228691|227|g|8B W-Grundlagen (4-6)
+u8bedw|11|6833976|227|g|8B Bedingte W. (7-11)
